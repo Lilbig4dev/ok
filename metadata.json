@@ -1,0 +1,11 @@
+{
+  "name": "OpenOmegle",
+  "description": "Instant random video matching and live text chat for everyone, with no age restriction or sign-up.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
